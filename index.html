@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohammed Saifudeen Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#0f172a;color:#fff;overflow-x:hidden}
+
+/* Gradient Background */
+body::before{
+content:"";
+position:fixed;
+width:200%;
+height:200%;
+background:linear-gradient(45deg,#168325,#3638a1,#972727,#d2df24);
+background-size:400% 400%;
+animation:gradientMove 10s ease infinite;
+z-index:-1;
+}
+@keyframes gradientMove{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+.container{padding:40px}
+
+/* Hero */
+.hero{
+text-align:center;
+padding:80px 20px;
+}
+.hero h1{
+font-size:3rem;
+font-weight:700;
+background:linear-gradient(90deg,#cf7878,#ffffff);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+background-clip: text;
+color: transparent;
+}
+.hero p{margin-top:10px;font-size:1.2rem;color:#e2e8f0}
+
+.contact{
+margin-top:15px;
+font-size:0.9rem;
+color:#cbd5f5;
+}
+
+/* Cards */
+.section{margin-top:60px}
+.section h2{margin-bottom:20px;font-size:2rem}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+padding:25px;
+border-radius:20px;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(10px);
+transition:0.4s;
+position:relative;
+overflow:hidden;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.03);
+box-shadow:0 20px 40px rgba(0,0,0,0.5);
+}
+
+.card::before{
+content:"";
+position:absolute;
+width:150%;
+height:150%;
+background:linear-gradient(45deg,transparent,#0ea5e9,transparent);
+top:-50%;
+left:-50%;
+animation:rotate 6s linear infinite;
+opacity:0;
+}
+.card:hover::before{opacity:0.3}
+
+@keyframes rotate{
+0%{transform:rotate(0deg)}
+100%{transform:rotate(360deg)}
+}
+
+/* Skills */
+.skill{
+margin-bottom:15px;
+}
+.skill span{font-size:0.9rem}
+.bar{
+height:6px;
+background:#1e293b;
+border-radius:10px;
+overflow:hidden;
+margin-top:5px;
+}
+.bar div{
+height:100%;
+background:linear-gradient(90deg,#38bdf8,#a78bfa);
+animation:load 2s ease forwards;
+}
+
+@keyframes load{
+from{width:0}
+}
+
+/* Footer */
+footer{
+margin-top:60px;
+text-align:center;
+font-size:0.8rem;
+color:#94a3b8;
+}
+
+
+
+/* Particle Canvas */
+#particles-js{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+z-index:-2;
+}
+
+</style>
+</head>
+<body>
+<div id="particles-js"></div>
+
+<div class="container">
+
+<section class="hero">
+<h1>Mohammed Saifudeen</h1>
+<p>Graphic Designer • UI/UX Designer • PHP Full Stack Developer</p>
+<div class="contact">
+📞 93455 38874 | ✉ saifudeenmd7@gmail.com
+</div>
+</section>
+
+<section class="section">
+<h2>About Me</h2>
+<div class="card">
+<p>I design visually stunning interfaces and build powerful web applications. I specialize in modern UI/UX design and full-stack development using PHP and Laravel.</p>
+</div>
+</section>
+
+<section class="section">
+<h2>Skills</h2>
+<div class="grid">
+
+<div class="card">
+<div class="skill"><span>HTML</span><div class="bar"><div style="width:95%"></div></div></div>
+<div class="skill"><span>CSS</span><div class="bar"><div style="width:90%"></div></div></div>
+<div class="skill"><span>JavaScript</span><div class="bar"><div style="width:85%"></div></div></div>
+</div>
+
+<div class="card">
+<div class="skill"><span>PHP / Laravel</span><div class="bar"><div style="width:88%"></div></div></div>
+<div class="skill"><span>Java</span><div class="bar"><div style="width:70%"></div></div></div>
+<div class="skill"><span>Bootstrap</span><div class="bar"><div style="width:85%"></div></div></div>
+</div>
+
+<div class="card">
+<div class="skill"><span>Photoshop</span><div class="bar"><div style="width:92%"></div></div></div>
+<div class="skill"><span>Illustrator</span><div class="bar"><div style="width:88%"></div></div></div>
+<div class="skill"><span>Figma</span><div class="bar"><div style="width:90%"></div></div></div>
+</div>
+
+<div class="card">
+<div class="skill"><span>MS Excel</span><div class="bar"><div style="width:80%"></div></div></div>
+<div class="skill"><span>MS Word</span><div class="bar"><div style="width:85%"></div></div></div>
+<div class="skill"><span>PowerPoint</span><div class="bar"><div style="width:78%"></div></div></div>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<h2>Projects</h2>
+<div class="grid">
+
+<div class="card">
+<h3>UI/UX Design</h3>
+<p>Modern mobile and web UI designs using Figma with user-centered design principles.</p>
+</div>
+
+<div class="card">
+<h3>Web Development</h3>
+<p>Dynamic web applications built with PHP, Laravel, and modern frontend technologies.</p>
+</div>
+
+<div class="card">
+<h3>Graphic Design</h3>
+<p>Creative branding, posters, and social media designs using Adobe tools.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<h2>Experience</h2>
+<div class="grid">
+
+<div class="card">
+<h3>Freelance Designer & Developer</h3>
+<p><strong>2023 - Present</strong></p>
+<p>Worked with clients to design UI/UX, build responsive websites, and develop full-stack applications using PHP and Laravel.</p>
+</div>
+
+<div class="card">
+<h3>UI/UX Projects</h3>
+<p><strong>Self & Client Projects</strong></p>
+<p>Designed modern mobile and web interfaces using Figma, focusing on user experience and clean design systems.</p>
+</div>
+
+<div class="card">
+<h3>Graphic Design</h3>
+<p><strong>Creative Work</strong></p>
+<p>Created posters, branding materials, and social media creatives using Adobe Photoshop, Illustrator, and InDesign.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<h2>Projects</h2>
+<div class="grid">
+
+<div class="card">
+<h3>E-Commerce Website</h3>
+<p>Full-stack e-commerce platform built using PHP and Laravel with authentication, cart, and payment integration.</p>
+</div>
+
+<div class="card">
+<h3>Portfolio UI Design</h3>
+<p>Designed a modern portfolio UI with animations, glassmorphism, and responsive layouts using Figma.</p>
+</div>
+
+<div class="card">
+<h3>Admin Dashboard</h3>
+<p>Developed a dynamic admin panel with charts, user management, and analytics using JavaScript and Bootstrap.</p>
+</div>
+
+<div class="card">
+<h3>Social Media Creatives</h3>
+<p>Designed engaging Instagram and marketing posters for brands using Adobe tools.</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+© 2026 Mohammed Saifudeen — Portfolio
+</footer>
+
+</div>
+
+
+
+<!-- Particles.js CDN -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+<script>
+particlesJS("particles-js", {
+  "particles": {
+    "number": { "value": 80 },
+    "color": { "value": "#ffffff" },
+    "shape": { "type": "circle" },
+    "opacity": { "value": 0.3 },
+    "size": { "value": 3 },
+    "line_linked": {
+      "enable": true,
+      "distance": 150,
+      "color": "#a78bfa",
+      "opacity": 0.2,
+      "width": 1
+    },
+    "move": {
+      "enable": true,
+      "speed": 2
+    }
+  },
+  "interactivity": {
+    "events": {
+      "onhover": { "enable": true, "mode": "repulse" }
+    },
+    "modes": {
+      "repulse": { "distance": 100 }
+    }
+  },
+  "retina_detect": true
+});
+</script>
+
+</body>
+</html>
